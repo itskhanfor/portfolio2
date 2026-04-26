@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junaid-Ahmad Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="#home">Junaid Ahmed<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#works">Works</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-left">
+    <div class="greeting">Hi,</div>
+    <div class="intro-line">I'am <span class="name">Junaid Ahmed</span></div>
+    <div class="role">Data Scientist</div>
+    <p class="hero-desc">I craft beautiful, functional digital experiences that blend clean aesthetics with intuitive interaction. Let's build something remarkable together.</p>
+    <div class="hero-btns">
+      <a href="#works" class="btn">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Hire Me</a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://www.linkedin.com/in/junaid-arain" class="social-icon" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      
+      <a href="https://github.com/junaid843" class="social-icon" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="blob-wrap">
+      <div class="blob-bg">
+        <svg viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg">
+          <path d="M200 20C310 20,390 90,385 200C380 310,310 400,200 400C100 400,20 340,20 220C20 100,90 20,200 20Z" fill="#4361ee"/>
+        </svg>
+      </div>
+      <div class="photo-circle">
+        <div class="photo-inner">
+         <svg width="300" height="300" viewBox="0 0 300 300">
+
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="150" cy="150" r="140"/>
+    </clipPath>
+  </defs>
+
+  <image 
+    href="img/1.png"
+    width="300"
+    height="300"
+    clip-path="url(#circleClip)"
+  />
+
+</svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar reveal">
+  <div class="stat-item"><div class="stat-num">3<sup>+</sup></div><div class="stat-label">Years Experience</div></div>
+  <div class="stat-item"><div class="stat-num">70<sup>+</sup></div><div class="stat-label">Projects Completed</div></div>
+  <div class="stat-item"><div class="stat-num">48<sup>+</sup></div><div class="stat-label">Happy Clients</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-img-wrap reveal">
+    <div class="about-img-box">
+  <img src="img/1.png" class="hero-svg-img" alt="">
+    </div>
+    <div class="about-badge"><span class="num">3+</span>Years of<br>Experience</div>
+  </div>
+
+  <div class="about-right reveal">
+    <span class="section-tag">About Me</span>
+    <h2 class="section-title">Data Scientist   <span>/</span> Data Analyst</h2>
+    <p class="section-sub">I am a passionate Computer Science student specializing in Data Science and Machine Learning. I love turning raw data into actionable insights using Python and its powerful libraries. Currently exploring Computer Vision and Real-time Analytics. I enjoy building end-to-end data projects that solve real-world problems.
+<br>
+    </p>
+    <div class="about-info-grid">
+      <div><div class="info-label">Name</div><div class="info-val">Junaid Ahmad</div></div>
+      <div><div class="info-label">Email</div><div class="info-val">junaidarain1999@gmail.com</div></div>
+      <div><div class="info-label">Location</div><div class="info-val">Karachi,Paksitna</div></div>
+      <div><div class="info-label">Availability</div><div class="info-val" style="color:#22c55e;">✦ Available</div></div>
+      <div><div class="info-label">Freelance</div><div class="info-val">Open</div></div>
+      <div><div class="info-label">Languages</div><div class="info-val">EN, UR</div></div>
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <a href="#contact" class="btn">Contact</a>
+      <button onclick="downloadCV()" class="btn btn-outline">Download CV</button>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal" style="text-align:center">
+    <span class="section-tag">What I Do</span>
+    <h2 class="section-title">My <span>Skills</span> & Expertise</h2>
+    <p class="section-sub" style="margin:0 auto">
+      I specialize in Data Science, Machine Learning, and AI-driven applications with strong analytical and visualization skills.
+    </p>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-card reveal">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="16 18 22 12 16 6"/>
+          <polyline points="8 6 2 12 8 18"/>
+        </svg>
+      </div>
+      <div class="skill-name">Python Programming</div>
+      <div class="skill-desc">
+        Building efficient applications and solving real-world problems using Python programming.
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-width="92"></div>
+      </div>
+      <div class="skill-pct">92%</div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="2"/>
+          <path d="M3 9h18M9 21V9"/>
+        </svg>
+      </div>
+      <div class="skill-name">Data Science Libraries</div>
+      <div class="skill-desc">
+        Experienced with NumPy, Pandas, Matplotlib, Seaborn, and Plotly for analysis and visualization.
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-width="90"></div>
+      </div>
+      <div class="skill-pct">90%</div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 8v4l3 3"/>
+        </svg>
+      </div>
+      <div class="skill-name">Machine Learning</div>
+      <div class="skill-desc">
+        Developing predictive models using Scikit-learn, TensorFlow, and Deep Learning techniques.
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-width="88"></div>
+      </div>
+      <div class="skill-pct">88%</div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div class="skill-name">Computer Vision</div>
+      <div class="skill-desc">
+        Working on CNN models, image classification, and real-time computer vision projects.
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-width="85"></div>
+      </div>
+      <div class="skill-pct">85%</div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+        </svg>
+      </div>
+      <div class="skill-name">Tools & Platforms</div>
+      <div class="skill-desc">
+        Skilled in Streamlit, Git, GitHub, and Jupyter Notebook for development and deployment.
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-width="87"></div>
+      </div>
+      <div class="skill-pct">87%</div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+      </div>
+      <div class="skill-name">Data Visualization</div>
+      <div class="skill-desc">
+        Creating interactive dashboards, analytics systems, and insightful visual reports.
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-bar" data-width="91"></div>
+      </div>
+      <div class="skill-pct">91%</div>
+    </div>
+
+  </div>
+</section>
+<!-- WORKS -->
+<section id="works">
+  <div class="works-header reveal">
+    <div><span class="section-tag">Portfolio</span><h2 class="section-title">My Recent <span>Works</span></h2></div>
+    <a href="https://github.com/junaid843" class="btn btn-outline">All Projects →</a>
+  </div>
+  <div class="works-grid">
+    <div class="work-card reveal">
+       <div class="work-thumb" style="background:url('img/1st.png') center/cover no-repeat;"></div>
+      <div class="work-body">
+        <div class="work-tags"><span class="work-tag">Python</span><span class="work-tag">Predictions</span></div>
+        <div class="work-title">: Road Safety AI – Computer Vision based Road Detection</div>
+        <div class="work-desc">Built a computer vision model to detect road conditions and improve road safety. Uses deep learning techniques for real-time road detection and analysis. Deployed as an interactive web app where users can upload images and get predictions.</div>
+        <a href=" https://github.com/junaid843/Computer-Vision-saferoad-ai-.git" class="work-link">View Case Study →</a>
+      </div>
+    </div>
+    <div class="work-card reveal">
+      <div class="work-thumb" style="background:url('img/2nd.jpeg') center/cover no-repeat;"></div>
+      <div class="work-body">
+        <div class="work-tags"><span class="work-tag">Python</span><span class="work-tag">Helps businesses</span></div>
+        <div class="work-title">Real-time Sales Analytics Dashboard</div>
+        <div class="work-desc">Developed an interactive real-time sales analytics dashboard that visualizes sales data dynamically. Helps businesses track sales performance, identify trends, and make data-driven decisions instantly. Features live data updates and multiple visualization options.</div>
+        <a href=" https://github.com/junaid843/Realtime-Sales-Analysis.git" class="work-link">View Case Study →</a>
+      </div>
+    </div>
+    <div class="work-card reveal">
+     <div class="work-thumb" style="background:url('img/3.jpeg') center/cover no-repeat;"></div>
+      <div class="work-body">
+        <div class="work-tags"><span class="work-tag">Python</span><span class="work-tag">Web Design</span></div>
+        <div class="work-title">CNN based Image Classification Model</div>
+        <div class="work-desc">Created a Convolutional Neural Network (CNN) model for image classification tasks. The model learns patterns from images and classifies them into different categories. Demonstrates deep learning concepts like feature extraction, pooling, and activation functions.</div>
+        <a href="  https://github.com/junaid843/CNN-Image_-classification.git" class="work-link">View Case Study →</a>
+      </div>
+    </div>
+  
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-title">Let's Work <span>Together</span></h2>
+    <p class="section-sub">Have a project in mind? I'd love to hear about it. Send me a message and let's create something amazing.</p>
+    <div class="contact-items">
+      <div class="contact-item">
+        <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div><div class="c-label">Email</div><div class="c-val">junaidarain1999@gmail.com</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.56 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><div class="c-label">Phone</div><div class="c-val">03202086166</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><div class="c-label">Location</div><div class="c-val">Karachi , Pakistan</div></div>
+      </div>
+    </div>
+    <div class="contact-socials">
+      <a href="https://www.linkedin.com/in/junaid-arain" class="social-icon" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      
+      <a href="https://github.com/junaid843" class="social-icon" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+      
+    </div>
+  </div>
+
+ <div class="contact-form reveal">
+  
+  <div class="form-title">Send Me a Message ✉️</div>
+
+  <form id="contactForm">
+
+    <div class="form-row">
+
+      <div class="form-group">
+        <label>First Name</label>
+        <input 
+          type="text" 
+          id="firstName"
+          placeholder="John"
+          required
+          pattern="[A-Za-z\s]+"
+          title="Only alphabets are allowed">
+      </div>
+
+      <div class="form-group">
+        <label>Last Name</label>
+        <input 
+          type="text" 
+          id="lastName"
+          placeholder="Doe"
+          required
+          pattern="[A-Za-z\s]+"
+          title="Only alphabets are allowed">
+      </div>
+
+    </div>
+
+    <div class="form-group">
+      <label>Email Address</label>
+      <input 
+        type="email" 
+        id="email"
+        placeholder="john@gmail.com"
+        required
+        pattern="[a-z0-9._%+\-]+@gmail\.com$"
+        title="Enter valid Gmail address">
+    </div>
+
+    <div class="form-group">
+      <label>Subject</label>
+      <input 
+        type="text" 
+        id="subject"
+        placeholder="Project Inquiry"
+        required>
+    </div>
+
+    <div class="form-group">
+      <label>Message</label>
+      <textarea 
+        id="message"
+        placeholder="Tell me about your project..."
+        required></textarea>
+    </div>
+
+   
+    <form action="junaidarain1999@gmail.com" method="POST">
+
+ 
+
+ 
+
+  <button type="submit" class="btn form-submit">Send Message</button>
+
+</form>
+    
+
+  </form>
+
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Message Sent Successfully ✅");
+
+    this.reset();
+
+});
+</script>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#home">Junaid Ahmad<span>.</span></a>
+      <p>Creating digital experiences that inspire, engage, and convert. Let's build something beautiful together.</p>
+      <div class="f-socials">
+       <a href="https://www.linkedin.com/in/junaid-arain" class="social-icon" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      
+      <a href="https://github.com/junaid843" class="social-icon" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+       
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+  <li><a href="#">Python Development</a></li>
+  <li><a href="#">Data Science</a></li>
+  <li><a href="#">Machine Learning</a></li>
+  <li><a href="#">Computer Vision</a></li>
+  <li><a href="#">Data Visualization</a></li>
+</ul>
+    </div>
+    <div class="footer-col">
+      <h4>Let's Talk</h4>
+      <ul>
+        <li><a href="mailto:hi@marlon.design">junaidarain1999@marlon.design</a></li>
+        <li><a href="#">03202086166</a></li>
+        <li><a href="#">Karachi, Pakistan</a></li>
+        <li><a href="#">Schedule a Call</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 <a href="#">junaid-arain</a>. All rights reserved.</span>
+    <span>Designed with ♥ · <a href="#">Privacy Policy</a> · <a href="#">Terms</a></span>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
